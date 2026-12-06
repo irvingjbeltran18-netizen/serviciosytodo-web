@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", function () {
         v("syt-q-correo") && "Correo: " + v("syt-q-correo"),
         v("syt-q-msg") && "Necesito: " + v("syt-q-msg"),
       ].filter(Boolean);
-      window.open("https://wa.me/526864657305?text=" + encodeURIComponent(lineas.join("\n")), "_blank");
+      window.open("https://wa.me/526861114223?text=" + encodeURIComponent(lineas.join("\n")), "_blank");
     });
   }
 });
