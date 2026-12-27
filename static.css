@@ -25,3 +25,22 @@ label[for^="syt-q-"] + :is(input, textarea):focus-visible {
   outline: 2px solid var(--color-ink-black) !important;
   outline-offset: 2px;
 }
+
+/* Added commercial details use the site's existing colors and typography. */
+.syt-commercial { max-width: 960px; margin: 36px auto; padding: 22px 32px; line-height: 1.6; }
+.syt-commercial-hero { margin-top: 18px; padding-bottom: 0; }
+.syt-commercial-hero h1 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(36px, 5vw, 53px); line-height: 1.16; margin: 18px 0; }
+.syt-commercial h2 { margin: 0 0 12px; font-size: var(--text-title); line-height: 1.2; }
+.syt-commercial h3 { margin: 0 0 6px; }
+.syt-commercial p { margin: 0 0 14px; }
+.syt-commercial :is(a, summary) { color: var(--color-ink-black); }
+.syt-commercial summary { cursor: pointer; font-weight: 600; }
+.syt-commercial details { border-bottom: 1px solid var(--color-mist-gray); padding: 10px 0; }
+.syt-commercial details p { margin: 8px 0 0; }
+.syt-commercial ol { padding-left: 22px; }
+.syt-service-index { display: flex; flex-wrap: wrap; gap: 6px 22px; padding-left: 20px; }
+.syt-service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; margin: 16px 0; }
+.syt-service-grid article { padding: 16px; background: var(--color-paper-white); border: 1px solid var(--color-mist-gray); border-radius: var(--radius-cards); scroll-margin-top: 90px; }
+.syt-service-grid article p { margin: 0; }
+.syt-commercial-cta { display: inline-block; max-width: max-content; box-sizing: border-box; padding: 12px 18px; margin: 0 0 12px; background: var(--color-ink-black); color: var(--color-paper-white) !important; border-radius: var(--radius-buttons); text-decoration: none; font-weight: 600; }
+.syt-commercial-cta:focus-visible, .syt-commercial :is(a, summary):focus-visible { outline: 2px solid var(--color-ink-black); outline-offset: 3px; }
