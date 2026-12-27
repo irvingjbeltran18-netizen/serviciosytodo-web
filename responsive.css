@@ -40,3 +40,27 @@
   /* Carrusel de fotos: nunca envolver, conserva su desplazamiento uno a la vez con las flechas */
   #syt-carrusel-track { flex-wrap: nowrap !important; }
 }
+
+/* El carrusel de Construcción muestra dos tarjetas desde 821 px.
+   Permitir que se ajusten al espacio disponible entre los controles. */
+@media (min-width: 821px) and (max-width: 960px) {
+  .syt-slider .syt-sl-track { flex: 0 1 752px; }
+  .syt-slider .syt-slide { flex: 1 1 0; min-width: 0; }
+  .syt-slider .syt-slide > div { width: 100% !important; box-sizing: border-box; }
+
+  .syt-contact-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) !important; }
+  .syt-contact-layout > div, .syt-contact-layout > div > div { min-width: 0; }
+  .syt-contact-layout > div:first-child { padding: 24px !important; }
+  .syt-contact-layout div[style*="grid-template-columns:1fr 1fr"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .syt-contact-layout :is(input, textarea) { width: 100%; min-width: 0; box-sizing: border-box; }
+  .syt-contact-layout a { overflow-wrap: anywhere; }
+  .syt-contact-layout > div:last-child > div[style*="align-items:flex-start"] > div:first-child {
+    flex: 0 0 40px;
+    width: 40px !important;
+    height: 40px !important;
+  }
+  .syt-contact-layout > div:last-child > div[style*="align-items:flex-start"] { gap: 8px !important; }
+  .syt-contact-layout > div:last-child > div[style*="align-items:flex-start"] > div:last-child { min-width: 0; }
+}
