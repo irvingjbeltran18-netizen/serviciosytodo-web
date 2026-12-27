@@ -8,3 +8,4 @@
 /.dev.vars*
 /wrangler.jsonc
 /github.md
+/_ds/
