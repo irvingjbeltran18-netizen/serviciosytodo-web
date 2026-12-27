@@ -1,0 +1,10 @@
+# Keep version-control and build metadata out of Workers Static Assets.
+/.git
+/.gitignore
+/.github
+/.wrangler
+/node_modules
+/.env*
+/.dev.vars*
+/wrangler.jsonc
+/github.md
