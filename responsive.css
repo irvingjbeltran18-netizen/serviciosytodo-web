@@ -7,7 +7,7 @@
   main div[style*="display: flex"] { flex-wrap: wrap; }
   /* Titulares display más chicos */
   main h1 { font-size: clamp(30px, 9vw, 42px) !important; }
-  main h2 { font-size: clamp(24px, 6.5vw, 30px) !important; }
+  main h2, main h1.syt-section-title { font-size: clamp(24px, 6.5vw, 30px) !important; }
   /* Secciones con menos padding lateral */
   main section { padding-left: 20px !important; padding-right: 20px !important; }
   /* Tarjetas de foto fijas se ajustan al ancho disponible */
