@@ -57,6 +57,10 @@ document.addEventListener("DOMContentLoaded", function () {
         v("syt-q-correo") && "Correo: " + v("syt-q-correo"),
         v("syt-q-msg") && "Necesito: " + v("syt-q-msg"),
       ].filter(Boolean);
+      var servicio = v("syt-q-servicio");
+      var nombres = { construccion: "Construcción", remodelacion: "Remodelación", mantenimiento: "Mantenimiento", tablaroca: "Tablaroca", otro: "Otro" };
+      if (nombres[servicio]) lineas.push("Servicio: " + nombres[servicio]);
+      if (window.sytMeasurement) window.sytMeasurement.formOpen(servicio);
       window.open("https://wa.me/526861114223?text=" + encodeURIComponent(lineas.join("\n")), "_blank");
     });
   }
