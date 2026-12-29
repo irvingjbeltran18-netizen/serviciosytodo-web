@@ -4,7 +4,7 @@
   const id = "G-YDHWBKPDHT";
   const key = "syt-analytics-choice-v1";
   const services = ["construccion", "remodelacion", "mantenimiento", "tablaroca", "otro", "desconocido"];
-  const paths = ["/", "/servicios", "/construccion", "/remodelacion", "/mantenimiento", "/mantenimiento/tablaroca", "/contacto", "/mision", "/trabajo"];
+  const paths = ["/", "/servicios", "/construccion", "/remodelacion", "/mantenimiento", "/mantenimiento/tablaroca", "/contacto", "/mision", "/trabajo", "/guias", "/guias/presupuesto-construccion-casa"];
   const path = location.pathname.replace(/\.html$/, "").replace(/\/index$/, "/").replace(/\/$/, "") || "/";
   const page = paths.includes(path) ? path : "/";
   const inferred = page.includes("tablaroca") ? "tablaroca" : services.includes(page.slice(1)) ? page.slice(1) : "desconocido";
